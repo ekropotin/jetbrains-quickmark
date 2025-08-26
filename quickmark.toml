@@ -1,0 +1,5 @@
+[linters.severity]
+default = 'warn'
+line-length = 'err'
+heading-increment = 'err'
+heading-style = 'err'

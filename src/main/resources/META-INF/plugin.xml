@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<idea-plugin>
+    <id>com.ekropotin.jetbrains-quickmark</id>
+    <name>QuickMark</name>
+    <vendor email="ekropotin@users.noreply.github.com" url="https://github.com/ekropotin/quickmark">ekropotin</vendor>
+    <version>0.0.1</version>
+
+    <description><![CDATA[
+QuickMark integration for JetBrains IDEs. Provides fast Markdown linting with real-time feedback through LSP integration.
+<br><br>
+<b>Features:</b>
+<ul>
+  <li>Real-time Markdown linting with save-on-update</li>
+  <li>Comprehensive rule set (50+ rules)</li>
+  <li>Fast Rust-powered performance</li>
+  <li>Configurable rules and severity levels</li>
+  <li>Support for CommonMark and GitHub Flavored Markdown</li>
+</ul>
+<br>
+<b>Requirements:</b> IntelliJ IDEA Ultimate Edition 2024.3.1+ (Community Edition not supported)
+    ]]></description>
+
+    <idea-version since-build="243.21565" until-build="253.*"/>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.ultimate</depends>
+
+    <resource-bundle>messages.QuickMarkBundle</resource-bundle>
+    <extensions defaultExtensionNs="com.intellij">
+        <!-- Language Server Protocol support -->
+        <platform.lsp.serverSupportProvider implementation="com.ekropotin.jetbrainsquickmark.QuickMarkLspServerSupportProvider"/>
+
+        <!-- Application services -->
+        <applicationService serviceImplementation="com.ekropotin.jetbrainsquickmark.QuickMarkSettings"/>
+
+        <!-- Notification groups -->
+        <notificationGroup displayType="BALLOON" id="QuickMark" />
+    </extensions>
+
+    <actions>
+        <!-- Add any actions here if needed -->
+    </actions>
+</idea-plugin>
