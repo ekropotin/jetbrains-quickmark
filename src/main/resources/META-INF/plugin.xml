@@ -3,6 +3,7 @@
     <id>com.ekropotin.jetbrains-quickmark</id>
     <name>QuickMark</name>
     <vendor email="ekropotin@users.noreply.github.com" url="https://github.com/ekropotin/quickmark">ekropotin</vendor>
+    <!-- this value is being overriden at build time, see pluginConfiguration in plugin.gradle.kts -->
     <version>0.0.1</version>
 
     <description><![CDATA[
@@ -19,6 +20,10 @@ QuickMark integration for JetBrains IDEs. Provides fast Markdown linting with re
 <br>
 <b>Requirements:</b> IntelliJ IDEA Ultimate Edition 2024.3.1+ (Community Edition not supported)
     ]]></description>
+
+    <change-notes>
+        <!-- The text for What's new section of the plugin page -->
+    </change-notes>
 
     <idea-version since-build="243.21565" until-build="253.*"/>
 
@@ -40,4 +45,5 @@ QuickMark integration for JetBrains IDEs. Provides fast Markdown linting with re
     <actions>
         <!-- Add any actions here if needed -->
     </actions>
+
 </idea-plugin>
